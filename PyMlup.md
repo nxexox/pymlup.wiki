@@ -1,5 +1,3 @@
-# PyMLup
-
 [![Linters and testing](https://github.com/nxexox/pymlup/actions/workflows/python-package.yml/badge.svg)](https://github.com/nxexox/pymlup/actions/workflows/python-package.yml)
 
 ## Introduction
